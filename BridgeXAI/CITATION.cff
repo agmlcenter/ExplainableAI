@@ -1,0 +1,73 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper it accompanies."
+title: "BridgeXAI"
+abstract: >-
+  Post-hoc interpretability audit of the BridgeDPI drug-target interaction
+  architecture on the Gao, Human and C. elegans benchmarks. Implements
+  Integrated Gradients, saliency, LRP, SmoothGrad, SmoothGrad-IG and occlusion
+  ablation at four depths of the network, strict-intersection consensus
+  feature sets, and a comparison between the original element-wise product
+  fusion and a concatenation variant that classifies every reported claim as
+  robust, architecture-dependent or seed-unstable.
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/agmlcenter/ExplainableAI"
+url: "https://github.com/agmlcenter/ExplainableAI/tree/main/BridgeXAI"
+keywords:
+  - explainable-ai
+  - interpretability
+  - drug-target-interaction
+  - graph-neural-networks
+  - integrated-gradients
+  - bioinformatics
+authors:
+  - family-names: "Vefghi"
+    given-names: "Ali"
+    affiliation: "Department of Mathematics and Computer Science, Amirkabir University of Technology, Tehran, Iran"
+  - family-names: "Rahmati"
+    given-names: "Zahed"
+    affiliation: "Department of Mathematics and Computer Science, Amirkabir University of Technology, Tehran, Iran"
+  - family-names: "Akbari"
+    given-names: "Mohammad"
+    affiliation: "Department of Mathematics and Computer Science, Amirkabir University of Technology, Tehran, Iran"
+preferred-citation:
+  type: article
+  title: >-
+    Where Black-box Drug-Target Interaction Prediction Models Look:
+    Cross-Method Explainability
+  year: 2026
+  notes: "Preprint; update with journal, volume, pages and DOI on acceptance."
+  authors:
+    - family-names: "Vefghi"
+      given-names: "Ali"
+      affiliation: "Department of Mathematics and Computer Science, Amirkabir University of Technology, Tehran, Iran"
+    - family-names: "Rahmati"
+      given-names: "Zahed"
+      affiliation: "Department of Mathematics and Computer Science, Amirkabir University of Technology, Tehran, Iran"
+    - family-names: "Akbari"
+      given-names: "Mohammad"
+      affiliation: "Department of Mathematics and Computer Science, Amirkabir University of Technology, Tehran, Iran"
+references:
+  - type: article
+    title: >-
+      BridgeDPI: a novel graph neural network for predicting drug-protein
+      interactions
+    authors:
+      - family-names: "Wu"
+        given-names: "Yifan"
+      - family-names: "Gao"
+        given-names: "Min"
+      - family-names: "Zeng"
+        given-names: "Min"
+      - family-names: "Zhang"
+        given-names: "Jie"
+      - family-names: "Li"
+        given-names: "Min"
+    journal: "Bioinformatics"
+    volume: 38
+    issue: 9
+    start: 2571
+    end: 2578
+    year: 2022
+    doi: "10.1093/bioinformatics/btac155"
+    notes: "Model backbone and preprocessing protocol."
